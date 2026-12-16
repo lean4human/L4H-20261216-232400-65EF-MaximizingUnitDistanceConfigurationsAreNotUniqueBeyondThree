@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-232400-65EF-MaximizingUnitDistanceConfigurationsAreNotUniqueBeyondThree",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "ef1898f49faa4510be290ae63bcc7560148e6bf0caaa208798e02d480299a156",
+      "source": {
+        "revision": "5bfc9bb0f52c3150bd3c8b6d694d3685e17819d1",
+        "path": "README.md",
+        "sha256": "27f2a455d6eb19f0c7564376380a16b89e6d973a456a78c4b807d16f75bb63ee",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Printed page 5, Geometry, item 15, the question after equation (5), in the clause asking whether the number of incongruent maximizing sets exceeds one for every point count greater than three.",
+        "prior_credit": "Paul Erdős posed the question in item 15. Anay Aggarwal identified the four-point counterexample in the Erdős Problems discussion. Alexeev, Mixon and Parshall record the five-edge diamond in their classification of the densest abstract unit-distance graphs."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every integer $n>3$, are there two noncongruent maximizing sets of $n$ points?\n\n**Known counterexample.** For $n=4$, five unit-distance pairs are maximal. Up to Euclidean congruence, the sole maximizing set consists of the four vertices of two unit equilateral triangles sharing an edge.",
+          "title": "Can two noncongruent planar configurations maximize unit distances at every point count above three? (Erdős Problem 668)",
+          "value": "The statement records the universal question in a form that can be refuted by the four-point example. It distinguishes Euclidean congruence of maximizing point sets from isomorphism of their unit-distance graphs."
+        },
+        "zh": {
+          "statement": "对每个整数 $n>3$，是否都存在两个互不全等的最优构型，每个构型由 $n$ 个点组成？\n\n**已知反例。** 当 $n=4$ 时，最多有五个单位距离点对。按欧氏全等计，唯一的最优构型由两个共边的单位等边三角形的四个顶点组成。",
+          "title": "四点及以上的平面单位距离点对最优构型是否总有两个不全等的例子（Erdős 问题 668）",
+          "value": "本题把原始的全称提问写成可以用四点反例否证的命题，并明确极大点集的欧氏全等与单位距离图的同构是两种不同的关系。"
+        }
+      }
+    }
+  }
 }
